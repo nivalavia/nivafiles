@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0",
-  "apkUrl": "https://github.com/nivalavia/nivafiles/raw/refs/heads/main/nivaplay/apk/nivaplay.apk",
-  "whatsNew": "🎵 Added lyrics support to the music player\n\n🔔 Added in-app update notifications\n\n🚀 No more uninstalling and reinstalling! Update directly from the app.\n\n🐛 Fixed numerous bugs and improved overall stability"
+  "versionCode": 21,
+  "versionName": "2.0.1",
+  "apkUrl": "https://raw.githubusercontent.com/nivalavia/nivafiles/main/nivaplay/apk/nivaplay.apk",
+  "whatsNew": "🎉 Introducing the Friends feature! 👥💙\n\n🤝 Connect with friends and enjoy a more social NivaPlay experience!\n\n🐛 Fixed bugs and improved overall app stability.\n\n✨ Update NivaPlay and enjoy!"
 }
