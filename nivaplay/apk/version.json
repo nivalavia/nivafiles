@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "2.2.0",
+  "versionCode": 24,
+  "versionName": "2.4.0",
   "apkUrl": "https://raw.githubusercontent.com/nivalavia/nivafiles/main/nivaplay/apk/nivaplay.apk",
-  "whatsNew": "🎵 Spotify Playlist Import is here!\n\n🚀 Use the /spotify command in NivaPlay Bot to import your Spotify playlists and automatically recreate them in NivaPlay!\n\n🐛 Bug fixes and stability improvements.\n\n✨ Update NivaPlay and enjoy your music!"
+  "whatsNew": "🐛 Bug fixes and stability improvements.\n\n✨ Update NivaPlay and enjoy your music!"
 }
