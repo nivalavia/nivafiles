@@ -1,6 +1,6 @@
 {
-  "versionCode": 2410,
-  "versionName": "2.4.1",
+  "versionCode": 2420,
+  "versionName": "2.4.2",
   "apkUrl": "https://raw.githubusercontent.com/nivalavia/nivafiles/main/nivaplay/apk/nivaplay.apk",
-  "whatsNew": "🕘 Recently played: your last songs in one list.\n\n📥 Songs you play are saved on your phone and play instantly — even offline. Choose the space in Profile → Data and storage.\n\n🐛 Bug fixes and stability improvements.\n\n✨ Update NivaPlay and enjoy your music!"
+  "whatsNew": "🐛 Bug fixes and stability improvements.\n\n✨ Update NivaPlay and enjoy your music!"
 }
