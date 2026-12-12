@@ -1,6 +1,6 @@
 {
-  "versionCode": 2420,
-  "versionName": "2.4.2",
+  "versionCode": 2430,
+  "versionName": "2.4.3",
   "apkUrl": "https://raw.githubusercontent.com/nivalavia/nivafiles/main/nivaplay/apk/nivaplay.apk",
-  "whatsNew": "🐛 Bug fixes and stability improvements.\n\n✨ Update NivaPlay and enjoy your music!"
+  "whatsNew": "🔔 Device notifications: get notified on your phone when a friend shares music with you, even when NivaPlay is closed.\n\n🐛 Bug fixes and stability improvements.\n\n✨ Update NivaPlay and enjoy your music!"
 }
